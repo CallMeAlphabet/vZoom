@@ -16,7 +16,7 @@
  */
 
 plugins {
-    id 'net.fabricmc.fabric-loom-remap' version '1.17-SNAPSHOT'
+    id 'net.fabricmc.fabric-loom-remap' version '1.19.7'
 }
 
 base { archivesName = "vzoom-fabric-1_21_9" }

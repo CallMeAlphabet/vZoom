@@ -1,6 +1,6 @@
 // fabric-26_1 -- NoRemap Loom (26.x ships Mojmap). Java 25.
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.17-SNAPSHOT'
+    id 'net.fabricmc.fabric-loom' version '1.19.7'
 }
 
 base { archivesName = "vzoom-fabric-26_1" }

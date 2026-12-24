@@ -26,12 +26,14 @@
   "mixins": [
     "vzoom-v261.mixins.json",
     "vzoom-v262.mixins.json",
-    "vzoom-v263.mixins.json"
+    "vzoom-v263.mixins.json",
+    "vzoom-v264.mixins.json",
+    "vzoom-v2641.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.19.0",
     "fabric-api": "*",
-    "minecraft": ">=26.1 <26.4",
+    "minecraft": ">=26.1 <26.5",
     "java": ">=25"
   },
   "suggests": {

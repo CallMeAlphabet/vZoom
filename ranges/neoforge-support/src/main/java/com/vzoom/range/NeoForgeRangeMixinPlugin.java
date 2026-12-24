@@ -2,7 +2,6 @@ package com.vzoom.range;
 
 import java.util.List;
 import java.util.Set;
-import net.neoforged.fml.loading.FMLLoader;
 import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
@@ -12,7 +11,7 @@ public final class NeoForgeRangeMixinPlugin implements IMixinConfigPlugin {
 
     @Override
     public void onLoad(String mixinPackage) {
-        adapter = RangeSupport.adapter(FMLLoader.versionInfo().mcVersion());
+        adapter = RangeSupport.adapter(NeoForgeVersion.minecraft());
     }
 
     @Override

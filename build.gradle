@@ -61,6 +61,8 @@ def rangeAdapterSpecs = [
     ':versions:fabric-26_1': [packageName: 'com.vzoom.range.fabric.twentysix.v261', javaVersion: 25, neoforge: false],
     ':versions:fabric-26_2': [packageName: 'com.vzoom.range.fabric.twentysix.v262', javaVersion: 25, neoforge: false],
     ':versions:fabric-26_3': [packageName: 'com.vzoom.range.fabric.twentysix.v263', javaVersion: 25, neoforge: false],
+    ':versions:fabric-26_4': [packageName: 'com.vzoom.range.fabric.twentysix.v264', javaVersion: 25, neoforge: false],
+    ':versions:fabric-26_4_1': [packageName: 'com.vzoom.range.fabric.twentysix.v2641', javaVersion: 25, neoforge: false],
     ':versions:neoforge-1_20_5': [packageName: 'com.vzoom.range.neoforge.current.v1205', javaVersion: 21, neoforge: true],
     ':versions:neoforge-1_21': [packageName: 'com.vzoom.range.neoforge.current.v121', javaVersion: 21, neoforge: true],
     ':versions:neoforge-1_21_2': [packageName: 'com.vzoom.range.neoforge.current.v1212', javaVersion: 21, neoforge: true],
@@ -69,7 +71,9 @@ def rangeAdapterSpecs = [
     ':versions:neoforge-1_21_11': [packageName: 'com.vzoom.range.neoforge.current.v12111', javaVersion: 21, neoforge: true],
     ':versions:neoforge-26_1': [packageName: 'com.vzoom.range.neoforge.twentysix.v261', javaVersion: 25, neoforge: true],
     ':versions:neoforge-26_2': [packageName: 'com.vzoom.range.neoforge.twentysix.v262', javaVersion: 25, neoforge: true],
-    ':versions:neoforge-26_3': [packageName: 'com.vzoom.range.neoforge.twentysix.v263', javaVersion: 25, neoforge: true]
+    ':versions:neoforge-26_3': [packageName: 'com.vzoom.range.neoforge.twentysix.v263', javaVersion: 25, neoforge: true],
+    ':versions:neoforge-26_4': [packageName: 'com.vzoom.range.neoforge.twentysix.v264', javaVersion: 25, neoforge: true],
+    ':versions:neoforge-26_4_1': [packageName: 'com.vzoom.range.neoforge.twentysix.v2641', javaVersion: 25, neoforge: true]
 ]
 
 gradle.afterProject { project, state ->

@@ -64,7 +64,7 @@ implementation "net.neoforged.fancymodloader:loader:1.0.16"
 
 processResources {
     inputs.property "version", project.version
-    filesMatching("mods.toml") { expand "version": project.version }
+    filesMatching("META-INF/mods.toml") { expand "version": project.version }
 }
 tasks.withType(JavaCompile).configureEach {
     options.encoding = "UTF-8"

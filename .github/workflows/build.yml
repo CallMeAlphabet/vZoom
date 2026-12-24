@@ -68,7 +68,7 @@ jobs:
           for task in \
             :versions:fabric-26_1:jar \
             :versions:fabric-26_2:jar \
-            :versions:fabric-26_3:jar; do gradle "$task"; done
+            :versions:fabric-26_3:jar :versions:fabric-26_4:jar :versions:fabric-26_4_1:jar; do gradle "$task"; done
           gradle :ranges:fabric-26:rangeJar
           gradle :ranges:neoforge-legacy:rangeJar
           for task in \
@@ -82,7 +82,7 @@ jobs:
           for task in \
             :versions:neoforge-26_1:jar \
             :versions:neoforge-26_2:jar \
-            :versions:neoforge-26_3:jar; do gradle "$task"; done
+            :versions:neoforge-26_3:jar :versions:neoforge-26_4:jar :versions:neoforge-26_4_1:jar; do gradle "$task"; done
           gradle :ranges:neoforge-26:rangeJar
       - name: Collect range jars
         id: collect
@@ -119,7 +119,7 @@ jobs:
                       if metadata['id'] != 'vzoom' or len(metadata['entrypoints']['client']) != 1:
                           raise SystemExit(f'invalid Fabric metadata in {path.name}')
                   else:
-                      metadata = [name for name in names if name in {'mods.toml', 'neoforge.mods.toml'}]
+                      metadata = [name for name in names if name in {'META-INF/mods.toml', 'META-INF/neoforge.mods.toml'}]
                       if len(metadata) != 1:
                           raise SystemExit(f'invalid NeoForge metadata in {path.name}')
                   if not any(name.startswith('vzoom') and name.endswith('.mixins.json') for name in names) or 'vzoom-range.properties' not in names and target['id'] != 'neoforge-1.20.2-1.20.4':

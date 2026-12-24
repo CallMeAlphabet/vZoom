@@ -2,13 +2,12 @@ package com.vzoom.range;
 
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.loading.FMLLoader;
 import net.neoforged.neoforge.common.NeoForge;
 
 @Mod("vzoom")
 public final class NeoForgeRangeBootstrap {
     public NeoForgeRangeBootstrap(IEventBus modBus) {
-        String version = FMLLoader.versionInfo().mcVersion();
+        String version = NeoForgeVersion.minecraft();
         String adapter = RangeSupport.adapter(version);
         try {
             modBus.register(Class.forName(adapter + ".VZoomClient$ModBus"));

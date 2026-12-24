@@ -18,7 +18,7 @@
 // fabric-26_3 uses NoRemap Loom: MC 26.x ships the client jar already in official
 // (Mojang) names, so there is nothing to deobfuscate and no mappings dep.
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.17-SNAPSHOT'
+    id 'net.fabricmc.fabric-loom' version '1.19.7'
 }
 
 base { archivesName = "vzoom-fabric-26_3" }
