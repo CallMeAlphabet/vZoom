@@ -51,6 +51,9 @@ public final class VZoomConfigIo {
             }
         }
         cfg.applyDefaultsIfInvalid();
+        if (!Files.exists(p)) {
+            save();
+        }
     }
 
     public static void save() {

@@ -16,6 +16,7 @@
 package com.vzoom.client;
 
 import com.vzoom.client.config.VZoomConfigIo;
+import com.vzoom.client.gui.VZoomConfigScreen;
 import com.vzoom.client.gui.ZoomHud;
 import com.vzoom.core.ZoomConfig;
 import com.vzoom.core.ZoomState;
@@ -26,7 +27,9 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.ModLoadingContext;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.client.ConfigScreenHandler;
 import net.neoforged.neoforge.client.event.RegisterGuiOverlaysEvent;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 
@@ -39,6 +42,12 @@ public class VZoomClient {
     public static KeyMapping ZOOM_OUT_KEY;
     public static KeyMapping ZOOM_RESET_KEY;
     public static KeyMapping RELOAD_CONFIG_KEY;
+
+    public VZoomClient() {
+        VZoomConfigIo.load();
+        ModLoadingContext.get().registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
+                () -> new ConfigScreenHandler.ConfigScreenFactory((minecraft, parent) -> new VZoomConfigScreen(parent)));
+    }
 
     @Mod.EventBusSubscriber(modid = MOD_ID, value = Dist.CLIENT, bus = Mod.EventBusSubscriber.Bus.MOD)
     public static class ModBus {
